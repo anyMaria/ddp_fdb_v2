@@ -1828,11 +1828,20 @@ img {
   .banner-bg-1, .banner-bg-2 { width: 90vw; }
 
   .objectifs-cards {
-    transform: scale(0.85);
-    transform-origin: top center;
-    margin-bottom: -150px;
-    width: 100vw;
-    margin-left: -40px;
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    margin-left: 0;
+    margin-bottom: 20px;
+  }
+  .flip-card {
+    position: static;
+    width: 80% !important;
+    height: 320px !important;
+    transform: none !important;
   }
 
   .valeurs-container { 
@@ -2090,7 +2099,7 @@ img {
     display: none;
   }
   
-  .hero { padding: 120px 20px 60px; }
+  .hero { padding: 120px 20px 60px; min-height: min(1000px, 100svh); }
   .hero-subtitle { font-size: 24px; }
   .hero-baseline { font-size: 18px; }
   .hero-info-group { flex-direction: column; gap: 20px; }
@@ -2455,4 +2464,26 @@ img {
     grid-template-columns: 1fr;
     gap: 20px;
   }
+}
+
+@media (max-width: 480px) {
+  .hero-subtitle { font-size: 18px; }
+  .hero-baseline { font-size: 15px; }
+  .btn-hero { font-size: 16px; padding: 12px 24px; }
+  .hero-buttons { gap: 12px; }
+
+  .edito { margin: 60px auto; }
+  .edito-quote { font-size: 17px; }
+  .author-name { font-size: 32px; }
+
+  .accordion-header { font-size: 15px; padding: 16px 18px; }
+  .accordion-item { border-radius: 30px; }
+  .accordion-content p { font-size: 15px; }
+
+  .btn-day { padding: 10px 22px; font-size: 18px; }
+
+  .footer-contact h3 { font-size: 18px; }
+  .footer-links a { font-size: 15px; }
+  .footer-container { gap: 30px; }
+  .footer-motto { font-size: 1.1em; }
 }
